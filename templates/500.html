@@ -1,0 +1,187 @@
+{% load i18n static %}
+{% get_current_language as LANGUAGE_CODE %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% trans "Sail with Me — Error 500" %}</title>
+  <link rel="icon" href="{% static 'img/logo-sails.svg' %}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      margin: 0;
+      background: var(--color-sand);
+      color: var(--color-ocean-deep);
+    }
+    .error-header,
+    .error-footer-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+      padding: 0.85rem 1rem;
+    }
+    .error-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: rgba(255, 255, 255, 0.92);
+      border-bottom: 1px solid rgb(13 148 136 / 0.12);
+    }
+    .error-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: Fredoka, system-ui, sans-serif;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--color-ocean);
+      text-decoration: none;
+    }
+    .error-nav {
+      display: flex;
+      gap: 0.25rem;
+    }
+    .error-nav a {
+      color: var(--color-ocean);
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+    }
+    .error-nav a:hover { background: rgb(240 253 250); }
+    .error500 {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 1rem;
+    }
+    .error500-scene {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 0.8fr);
+      gap: 1.5rem;
+      align-items: end;
+    }
+    .error500-bubble {
+      background: #fff;
+      color: var(--color-ocean);
+      border-radius: 1.5rem;
+      padding: 1.25rem 1.4rem 1.1rem;
+      box-shadow: 0 4px 24px rgb(12 74 110 / 0.08);
+      position: relative;
+    }
+    .error500-bubble::after {
+      content: "";
+      position: absolute;
+      right: -14px;
+      bottom: 2.5rem;
+      border-width: 12px 0 12px 14px;
+      border-style: solid;
+      border-color: transparent transparent transparent #fff;
+    }
+    .error500-bubble p {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+    .error500-code {
+      margin: 0.85rem 0 0;
+      font-family: Fredoka, system-ui, sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--color-ocean-deep);
+    }
+    .error500-art { justify-self: center; }
+    .return-button { margin-top: 1.5rem; text-decoration: none; }
+    .error-footer {
+      margin-top: 2rem;
+      background: var(--color-ocean-deep);
+      color: var(--color-sand);
+    }
+    .error-footer a { color: #fff; }
+    .error-footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.25rem;
+      padding-bottom: 1.5rem;
+      font-size: 0.875rem;
+    }
+    .error-footer nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+    .error-footer nav a { color: rgb(204 251 241 / 0.9); text-decoration: none; font-weight: 700; }
+    .error-footer nav a:hover { color: #fff; }
+    @media (max-width: 700px) {
+      .error-nav { display: none; }
+      .error500-scene { grid-template-columns: 1fr; }
+      .error500-art { order: -1; }
+      .error500-bubble::after { display: none; }
+    }
+  </style>
+</head>
+<body class="error-page">
+  <header class="error-header">
+    <a class="error-brand" href="/">
+      <img src="{% static 'img/logo-sails.svg' %}" alt="" width="36" height="36">
+      Sail with Me
+    </a>
+    <nav class="error-nav" aria-label="Sail with Me">
+      <a href="/listings/">{% trans "Listings" %}</a>
+      <a href="/profiles/directory/">{% trans "Crew members" %}</a>
+      <a href="/listings/faq/">{% trans "FAQ" %}</a>
+    </nav>
+  </header>
+
+  <main class="error500" role="main" aria-label="{% trans 'Error 500. The crossing is delayed for technical reasons.' %}">
+    <div class="error500-scene">
+      <div class="error500-bubble">
+        <p>{% trans "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons." %}</p>
+        <p class="error500-code">{% trans "Error 500" %}</p>
+      </div>
+      <svg class="error500-art" viewBox="0 0 260 300" width="240" height="277" aria-hidden="true">
+        <g fill="#0c4a6e">
+          <ellipse cx="78" cy="38" rx="50" ry="18"/>
+          <ellipse cx="140" cy="28" rx="58" ry="22"/>
+          <ellipse cx="196" cy="40" rx="38" ry="15"/>
+        </g>
+        <ellipse cx="124" cy="50" rx="24" ry="10" fill="#14b8a6"/>
+        <path fill="#0d9488" d="M16 228 C80 206 180 206 244 228 L222 258 C160 244 90 244 38 258 Z"/>
+        <path fill="#082f49" d="M52 246 C100 236 170 236 214 246 L204 264 C160 256 100 256 62 264 Z"/>
+        <rect x="92" y="86" width="8" height="142" rx="2" fill="#0c4a6e"/>
+        <polygon points="100,96 150,186 100,168" fill="#0c4a6e"/>
+        <polygon points="92,114 36,186 92,168" fill="#fbbf24"/>
+        <rect x="186" y="158" width="42" height="54" rx="16" fill="#0c4a6e"/>
+        <rect x="166" y="172" width="22" height="9" rx="4" fill="#0c4a6e"/>
+        <rect x="226" y="172" width="22" height="9" rx="4" fill="#0c4a6e"/>
+        <rect x="194" y="206" width="11" height="30" rx="4" fill="#0c4a6e"/>
+        <rect x="212" y="206" width="11" height="30" rx="4" fill="#0c4a6e"/>
+        <circle cx="207" cy="140" r="18" fill="#0c4a6e"/>
+        <path d="M191 136 a16 16 0 0 1 32 0" fill="none" stroke="#fff" stroke-width="3"/>
+        <circle cx="225" cy="148" r="4" fill="none" stroke="#fff" stroke-width="2"/>
+        <rect x="197" y="136" width="8" height="3" rx="1" fill="#fff"/>
+        <rect x="211" y="136" width="8" height="3" rx="1" fill="#fff"/>
+      </svg>
+    </div>
+    <a class="return-button btn-primary" href="/">{% trans "Back to home" %}</a>
+  </main>
+
+  <footer class="error-footer">
+    <div class="wave-separator" aria-hidden="true"></div>
+    <div class="error-footer-inner">
+      <p>{% trans "Need help? Write to us at" %} <a href="mailto:contact@sailwithme.net">contact@sailwithme.net</a></p>
+      <nav aria-label="Sail with Me">
+        <a href="/listings/">{% trans "Listings" %}</a>
+        <a href="/billing/pricing/">{% trans "Pricing" %}</a>
+        <a href="/legal/cgu/">{% trans "Terms of use" %}</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -2345,6 +2345,30 @@ msgstr ""
 "medium text-sky-700 hover:underline\">Connecte-toi</a> et relie-le depuis "
 "ton profil."
 
+#: templates/500.html
+msgid "Sail with Me — Error 500"
+msgstr "Sail with Me — Erreur 500"
+
+#: templates/500.html
+msgid "Error 500. The crossing is delayed for technical reasons."
+msgstr "Erreur 500. La traversée est retardée pour des raisons techniques."
+
+#: templates/500.html
+msgid "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
+msgstr "Mesdames et messieurs, votre skipper vous parle … la traversée est retardée pour des raisons techniques."
+
+#: templates/500.html
+msgid "Error 500"
+msgstr "Erreur 500"
+
+#: templates/500.html
+msgid "Back to home"
+msgstr "Retour à l'accueil"
+
+#: templates/500.html
+msgid "Need help? Write to us at"
+msgstr "Besoin d'aide ? Écris-nous à"
+
 #~ msgid ""
 #~ "Filter by port, programme, and ISO weeks — with no filter, everyone is "
 #~ "listed."

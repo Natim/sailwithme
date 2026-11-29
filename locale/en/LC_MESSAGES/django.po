@@ -2354,6 +2354,30 @@ msgstr ""
 "medium text-sky-700 hover:underline\">Log in</a> and link it from your "
 "profile."
 
+#: templates/500.html
+msgid "Sail with Me — Error 500"
+msgstr "Sail with Me — Error 500"
+
+#: templates/500.html
+msgid "Error 500. The crossing is delayed for technical reasons."
+msgstr "Error 500. The crossing is delayed for technical reasons."
+
+#: templates/500.html
+msgid "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
+msgstr "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
+
+#: templates/500.html
+msgid "Error 500"
+msgstr "Error 500"
+
+#: templates/500.html
+msgid "Back to home"
+msgstr "Back to home"
+
+#: templates/500.html
+msgid "Need help? Write to us at"
+msgstr "Need help? Write to us at"
+
 #~ msgid ""
 #~ "Filter by port, programme, and ISO weeks — with no filter, everyone is "
 #~ "listed."

@@ -2333,6 +2333,30 @@ msgstr ""
 "class=\"font-medium text-sky-700 hover:underline\">Inicia sesión</a> y "
 "vínculala desde tu perfil."
 
+#: templates/500.html
+msgid "Sail with Me — Error 500"
+msgstr "Sail with Me — Error 500"
+
+#: templates/500.html
+msgid "Error 500. The crossing is delayed for technical reasons."
+msgstr "Error 500. La travesía se retrasa por razones técnicas."
+
+#: templates/500.html
+msgid "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
+msgstr "Señoras y señores, les habla su patrón … la travesía se retrasa por razones técnicas."
+
+#: templates/500.html
+msgid "Error 500"
+msgstr "Error 500"
+
+#: templates/500.html
+msgid "Back to home"
+msgstr "Volver al inicio"
+
+#: templates/500.html
+msgid "Need help? Write to us at"
+msgstr "¿Necesitas ayuda? Escríbenos a"
+
 #~ msgid ""
 #~ "Filter by port, programme, and ISO weeks — with no filter, everyone is "
 #~ "listed."
