@@ -32,3 +32,9 @@ DEFAULT_FROM_EMAIL = env(
     default="Sail with Me <noreply@sailwithme.net>",
 )
 EMAIL_BCC = ["contact@sailwithme.net"]
+
+# Unhandled exceptions (HTTP 500) are emailed by Django's default mail_admins
+# handler, which only runs when DEBUG is False.
+ADMINS = [("Sail with Me", "contact@sailwithme.net")]
+SERVER_EMAIL = DEFAULT_FROM_EMAIL
+EMAIL_SUBJECT_PREFIX = "[Sail with Me] "
