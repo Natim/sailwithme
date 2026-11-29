@@ -20,10 +20,8 @@ msgstr ""
 "1 : 2;\n"
 
 #: apps/billing/models.py:10 apps/billing/services.py:68
-#, fuzzy
-#| msgid "Crew Pass — season"
 msgid "Crew Pass — welcome month"
-msgstr "Pase de tripulación — temporada"
+msgstr "Pase de tripulación — mes de bienvenida"
 
 #: apps/billing/models.py:11 apps/billing/services.py:87
 msgid "Crew Pass — season"
@@ -47,10 +45,9 @@ msgid "Staff access"
 msgstr "ACCESO PERSONAL"
 
 #: apps/billing/services.py:64
-#, fuzzy, python-format
-#| msgid "Crew Pass — season active until %(date)s"
+#, python-format
 msgid "Crew Pass — welcome month until %(date)s"
-msgstr "Pase de tripulación — temporada activa hasta el %(date)s"
+msgstr "Pase de tripulación — mes de bienvenida activo hasta el %(date)s"
 
 #: apps/billing/services.py:83
 #, python-format
@@ -200,17 +197,13 @@ msgstr "Todos"
 
 #: apps/listings/forms.py:14 templates/core/home.html:33
 #: templates/listings/search.html:14
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captain / skipper looking for crew"
-msgstr "Buscando equipo"
+msgstr "Capitán / patrón que busca tripulación"
 
 #: apps/listings/forms.py:15 templates/core/home.html:34
 #: templates/listings/search.html:15
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a boat to cross"
-msgstr "Buscando litera"
+msgstr "Tripulante que busca un barco para cruzar"
 
 #: apps/listings/forms.py:16 apps/listings/models.py:37
 #: apps/listings/views.py:63 templates/core/home.html:35
@@ -279,22 +272,16 @@ msgid "Berths available"
 msgstr "Atracaderos disponibles"
 
 #: apps/listings/forms.py:96
-#, fuzzy
-#| msgid "Daily contribution (€)"
 msgid "Daily contribution requested (€)"
-msgstr "Contribución diaria (€)"
+msgstr "Contribución diaria solicitada (€)"
 
 #: apps/listings/forms.py:97
-#, fuzzy
-#| msgid "Minimum level"
 msgid "Minimum level required"
-msgstr "MINIMA"
+msgstr "Nivel mínimo requerido"
 
 #: apps/listings/forms.py:99
-#, fuzzy
-#| msgid "Requirements"
 msgid "Requirements for crew"
-msgstr "Requisitos"
+msgstr "Requisitos para la tripulación"
 
 #: apps/listings/forms.py:100
 msgid "Route flexibility (nm)"
@@ -309,34 +296,24 @@ msgid "Training fee (€/day)"
 msgstr ""
 
 #: apps/listings/forms.py:112
-#, fuzzy
-#| msgid "Public nickname"
 msgid "Place name"
-msgstr "Apodo público"
+msgstr "Nombre del lugar"
 
 #: apps/listings/forms.py:113
-#, fuzzy
-#| msgid "Berths available"
 msgid "Places available"
-msgstr "Atracaderos disponibles"
+msgstr "Plazas disponibles"
 
 #: apps/listings/forms.py:114
-#, fuzzy
-#| msgid "Languages spoken"
 msgid "Languages I speak"
-msgstr "idiomas hablados"
+msgstr "Idiomas que hablo"
 
 #: apps/listings/forms.py:115
 msgid "What I'm looking for on board"
 msgstr ""
 
 #: apps/listings/forms.py:177 apps/listings/forms.py:180
-#, fuzzy
-#| msgid "Click the map to set departure then arrival before publishing."
 msgid "Click the map to set the place before publishing."
-msgstr ""
-"Haz clic en el mapa para establecer la salida y la llegada antes de "
-"publicarlo."
+msgstr "Haz clic en el mapa para marcar el lugar antes de publicarlo."
 
 #: apps/listings/forms.py:182
 msgid "Click the map to set departure then arrival before publishing."
@@ -399,10 +376,8 @@ msgstr ""
 "Para filtrar por fecha, introduzca el año y las dos semanas (desde / hasta)."
 
 #: apps/listings/forms.py:318
-#, fuzzy
-#| msgid "Message to the skipper"
 msgid "Message to the crew member"
-msgstr "Mensaje al patrón"
+msgstr "Mensaje al tripulante"
 
 #: apps/listings/forms.py:320
 msgid "Describe your boat, experience, and what you can offer…"
@@ -438,10 +413,8 @@ msgid "Sail with Me — new listings for your alert"
 msgstr "Sail with Me — nuevos anuncios para tu alerta"
 
 #: apps/listings/models.py:35 templates/listings/form.html:20
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "I have a boat — looking for crew"
-msgstr "Buscando equipo"
+msgstr "Tengo un barco — busco tripulación"
 
 #: apps/listings/models.py:36 templates/listings/form.html:25
 msgid "Looking for a berth"
@@ -522,20 +495,12 @@ msgstr ""
 "llegada."
 
 #: apps/listings/views.py:35
-#, fuzzy
-#| msgid "Click the map to set departure then arrival before publishing."
 msgid "Click the map to set the training place."
-msgstr ""
-"Haz clic en el mapa para establecer la salida y la llegada antes de "
-"publicarlo."
+msgstr "Haz clic en el mapa para marcar el lugar de la formación."
 
 #: apps/listings/views.py:36
-#, fuzzy
-#| msgid "Route set. Click the map to change departure, then arrival."
 msgid "Place set. Click the map to change it."
-msgstr ""
-"Ruta establecida. Haz clic en el mapa para cambiar la salida y luego la "
-"llegada."
+msgstr "Lugar marcado. Haz clic en el mapa para cambiarlo."
 
 #: apps/listings/views.py:37 templates/core/home.html:39
 msgid "Departure"
@@ -554,16 +519,12 @@ msgid "Fix your search criteria."
 msgstr "SUS CRITERIOS DE BÚSQUEDA"
 
 #: apps/listings/views.py:61 templates/core/home.html:64
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captains looking for crew"
-msgstr "Buscando equipo"
+msgstr "Capitanes que buscan tripulación"
 
 #: apps/listings/views.py:62 templates/core/home.html:66
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a crossing"
-msgstr "Buscando litera"
+msgstr "Tripulantes que buscan una travesía"
 
 #: apps/listings/views.py:140
 msgid "Your Crew Pass has expired. Renew on Pricing to post listings."
@@ -936,25 +897,18 @@ msgid "Confirm Email Address"
 msgstr ""
 
 #: templates/account/email_confirm.html:13
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium text-"
 "sky-700 hover:underline\">%(email)s</a> is an email address for user "
 "%(user_display)s."
 msgstr ""
-"¿Ya tienes una cuenta con este correo? <a href=\"%(login_url)s\" "
-"class=\"font-medium text-sky-700 hover:underline\">Inicia sesión</a> y "
-"vínculala desde tu perfil."
+"Confirma que <a href=\"mailto:%(email)s\" class=\"font-medium text-sky-700 "
+"hover:underline\">%(email)s</a> es un correo del usuario %(user_display)s."
 
 #: templates/account/email_confirm.html:18
-#, fuzzy
-#| msgid "Confirm deletion"
 msgid "Confirm"
-msgstr "Confirmar borrado"
+msgstr "Confirmar"
 
 #: templates/account/email_confirm.html:23
 #, python-format
@@ -964,19 +918,15 @@ msgid ""
 msgstr ""
 
 #: templates/account/email_confirm.html:29
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "This email confirmation link expired or is invalid. Please <a "
 "href=\"%(email_url)s\" class=\"font-medium text-sky-700 "
 "hover:underline\">issue a new email confirmation request</a>."
 msgstr ""
-"¿Ya tienes una cuenta con este correo? <a href=\"%(login_url)s\" "
-"class=\"font-medium text-sky-700 hover:underline\">Inicia sesión</a> y "
-"vínculala desde tu perfil."
+"Este enlace de confirmación ha caducado o no es válido. <a "
+"href=\"%(email_url)s\" class=\"font-medium text-sky-700 hover:underline\">Pide "
+"un nuevo correo de confirmación</a>."
 
 #: templates/account/login.html:4 templates/account/login.html:7
 #: templates/account/login.html:28
@@ -1412,10 +1362,8 @@ msgid ""
 msgstr ""
 
 #: templates/core/cloudy.html:46
-#, fuzzy
-#| msgid "View plans"
 msgid "Two plans"
-msgstr "Ver los planes"
+msgstr "Dos planes"
 
 #: templates/core/cloudy.html:48
 msgid ""
@@ -1499,10 +1447,8 @@ msgid "Round-trip cruise sessions in port — apply for a place on a listing."
 msgstr ""
 
 #: templates/core/home.html:94
-#, fuzzy
-#| msgid "Browse listings"
 msgid "Browse training listings"
-msgstr "Navegar por listados"
+msgstr "Ver anuncios de formación"
 
 #: templates/core/home.html:98
 msgid "Popular routes"
@@ -1888,10 +1834,8 @@ msgid "Send proposal"
 msgstr ""
 
 #: templates/listings/detail.html:57
-#, fuzzy
-#| msgid "Applications"
 msgid "Send application"
-msgstr "Aplicaciones"
+msgstr "Enviar solicitud"
 
 #: templates/listings/detail.html:67
 msgid "Applications"
@@ -2007,10 +1951,8 @@ msgid "Route on the map"
 msgstr "Ruta en el mapa"
 
 #: templates/listings/form.html:47
-#, fuzzy
-#| msgid "Route on the map"
 msgid "Place on the map"
-msgstr "Ruta en el mapa"
+msgstr "Lugar en el mapa"
 
 #: templates/listings/form.html:51
 msgid "Clear route"
@@ -2054,6 +1996,10 @@ msgid ""
 "in search only while the author has an active Crew Pass (welcome month or "
 "paid plan). Skippers are always listed."
 msgstr ""
+"Filtra por tipo de anuncio, puerto, programa y semanas ISO. Los anuncios de "
+"tripulantes solo aparecen en la búsqueda mientras el autor tiene un Pase de "
+"tripulación activo (mes de bienvenida o plan de pago). Los patrones siempre "
+"aparecen."
 
 #: templates/listings/search.html:36
 msgid "Reset"
@@ -2160,24 +2106,20 @@ msgid "Identity"
 msgstr "Usuario"
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "You can contact other members and apply to listings."
 msgid ""
 "You can contact other members, apply to listings, and keep crew listings "
 "visible in search."
 msgstr ""
-"Puedes ponerte en contacto con otros miembros y enviar una solicitud a los "
-"anuncios."
+"Puedes contactar a otros miembros, enviar solicitudes a los anuncios y "
+"mantener visibles en la búsqueda los anuncios de tripulantes."
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "A Crew Pass is required to contact members and apply."
 msgid ""
 "A Crew Pass is required to contact members, apply, and show crew listings in "
 "search."
 msgstr ""
-"Se requiere un pase de tripulación para contactar a los miembros y "
-"solicitarlo."
+"Se necesita un Pase de tripulación para contactar a los miembros, enviar "
+"solicitudes y mostrar los anuncios de tripulantes en la búsqueda."
 
 #: templates/profiles/edit.html:59
 msgid "View plans"
@@ -2366,3 +2308,4 @@ msgstr "¿Necesitas ayuda? Escríbenos a"
 
 #~ msgid "Route · Dates · Crew · Details"
 #~ msgstr "Ruta · Fechas · Tripulación · Detalles"
+

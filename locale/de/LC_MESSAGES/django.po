@@ -18,10 +18,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: apps/billing/models.py:10 apps/billing/services.py:68
-#, fuzzy
-#| msgid "Crew Pass — season"
 msgid "Crew Pass — welcome month"
-msgstr "Crew Pass — Saison"
+msgstr "Crew Pass — Willkommensmonat"
 
 #: apps/billing/models.py:11 apps/billing/services.py:87
 msgid "Crew Pass — season"
@@ -45,10 +43,9 @@ msgid "Staff access"
 msgstr "Teamzugang"
 
 #: apps/billing/services.py:64
-#, fuzzy, python-format
-#| msgid "Crew Pass — season active until %(date)s"
+#, python-format
 msgid "Crew Pass — welcome month until %(date)s"
-msgstr "Crew Pass — Saison aktiv bis %(date)s"
+msgstr "Crew Pass — Willkommensmonat aktiv bis %(date)s"
 
 #: apps/billing/services.py:83
 #, python-format
@@ -198,17 +195,13 @@ msgstr "Alle"
 
 #: apps/listings/forms.py:14 templates/core/home.html:33
 #: templates/listings/search.html:14
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captain / skipper looking for crew"
-msgstr "Suche Mitsegler"
+msgstr "Kapitän / Skipper sucht Mitsegler"
 
 #: apps/listings/forms.py:15 templates/core/home.html:34
 #: templates/listings/search.html:15
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a boat to cross"
-msgstr "Suche eine Koje"
+msgstr "Mitsegler sucht ein Boot für die Überfahrt"
 
 #: apps/listings/forms.py:16 apps/listings/models.py:37
 #: apps/listings/views.py:63 templates/core/home.html:35
@@ -277,22 +270,16 @@ msgid "Berths available"
 msgstr "Freie Kojen"
 
 #: apps/listings/forms.py:96
-#, fuzzy
-#| msgid "Daily contribution (€)"
 msgid "Daily contribution requested (€)"
-msgstr "Tagesbeitrag (€)"
+msgstr "Gewünschter Tagesbeitrag (€)"
 
 #: apps/listings/forms.py:97
-#, fuzzy
-#| msgid "Minimum level"
 msgid "Minimum level required"
-msgstr "Mindestniveau"
+msgstr "Erforderliches Mindestniveau"
 
 #: apps/listings/forms.py:99
-#, fuzzy
-#| msgid "Requirements"
 msgid "Requirements for crew"
-msgstr "Anforderungen"
+msgstr "Anforderungen an die Mitsegler"
 
 #: apps/listings/forms.py:100
 msgid "Route flexibility (nm)"
@@ -307,34 +294,24 @@ msgid "Training fee (€/day)"
 msgstr ""
 
 #: apps/listings/forms.py:112
-#, fuzzy
-#| msgid "Public nickname"
 msgid "Place name"
-msgstr "Öffentlicher Name"
+msgstr "Ortsname"
 
 #: apps/listings/forms.py:113
-#, fuzzy
-#| msgid "Berths available"
 msgid "Places available"
-msgstr "Freie Kojen"
+msgstr "Freie Plätze"
 
 #: apps/listings/forms.py:114
-#, fuzzy
-#| msgid "Languages spoken"
 msgid "Languages I speak"
-msgstr "Gesprochene Sprachen"
+msgstr "Sprachen, die ich spreche"
 
 #: apps/listings/forms.py:115
 msgid "What I'm looking for on board"
 msgstr ""
 
 #: apps/listings/forms.py:177 apps/listings/forms.py:180
-#, fuzzy
-#| msgid "Click the map to set departure then arrival before publishing."
 msgid "Click the map to set the place before publishing."
-msgstr ""
-"Klicke auf die Karte, um zuerst die Abfahrt und dann die Ankunft zu setzen, "
-"bevor du veröffentlichst."
+msgstr "Klicke auf die Karte, um den Ort zu setzen, bevor du veröffentlichst."
 
 #: apps/listings/forms.py:182
 msgid "Click the map to set departure then arrival before publishing."
@@ -396,10 +373,8 @@ msgid "To filter by date, enter the year and both weeks (from / to)."
 msgstr "Für die Datumssuche Jahr und beide Wochen angeben (von / bis)."
 
 #: apps/listings/forms.py:318
-#, fuzzy
-#| msgid "Message to the skipper"
 msgid "Message to the crew member"
-msgstr "Nachricht an den Skipper"
+msgstr "Nachricht an den Mitsegler"
 
 #: apps/listings/forms.py:320
 msgid "Describe your boat, experience, and what you can offer…"
@@ -435,10 +410,8 @@ msgid "Sail with Me — new listings for your alert"
 msgstr "Sail with Me — neue Anzeigen für deinen Alarm"
 
 #: apps/listings/models.py:35 templates/listings/form.html:20
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "I have a boat — looking for crew"
-msgstr "Suche Mitsegler"
+msgstr "Ich habe ein Boot — ich suche Mitsegler"
 
 #: apps/listings/models.py:36 templates/listings/form.html:25
 msgid "Looking for a berth"
@@ -519,20 +492,12 @@ msgstr ""
 "Ankunft zu ändern."
 
 #: apps/listings/views.py:35
-#, fuzzy
-#| msgid "Click the map to set departure then arrival before publishing."
 msgid "Click the map to set the training place."
-msgstr ""
-"Klicke auf die Karte, um zuerst die Abfahrt und dann die Ankunft zu setzen, "
-"bevor du veröffentlichst."
+msgstr "Klicke auf die Karte, um den Trainingsort zu setzen."
 
 #: apps/listings/views.py:36
-#, fuzzy
-#| msgid "Route set. Click the map to change departure, then arrival."
 msgid "Place set. Click the map to change it."
-msgstr ""
-"Route gesetzt. Klicke auf die Karte, um zuerst die Abfahrt und dann die "
-"Ankunft zu ändern."
+msgstr "Ort gesetzt. Klicke auf die Karte, um ihn zu ändern."
 
 #: apps/listings/views.py:37 templates/core/home.html:39
 msgid "Departure"
@@ -551,16 +516,12 @@ msgid "Fix your search criteria."
 msgstr "Korrigiere deine Suchkriterien."
 
 #: apps/listings/views.py:61 templates/core/home.html:64
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captains looking for crew"
-msgstr "Suche Mitsegler"
+msgstr "Kapitäne suchen Mitsegler"
 
 #: apps/listings/views.py:62 templates/core/home.html:66
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a crossing"
-msgstr "Suche eine Koje"
+msgstr "Mitsegler suchen eine Überfahrt"
 
 #: apps/listings/views.py:140
 msgid "Your Crew Pass has expired. Renew on Pricing to post listings."
@@ -763,8 +724,6 @@ msgid "Skipper"
 msgstr "Skipper"
 
 #: apps/profiles/models.py:25 templates/listings/detail.html:38
-#, fuzzy
-#| msgid "Crew members"
 msgid "Crew member"
 msgstr "Mitsegler"
 
@@ -777,10 +736,8 @@ msgid "Beginner"
 msgstr ""
 
 #: apps/profiles/models.py:32
-#, fuzzy
-#| msgid "Offshore passage"
 msgid "Offshore sailor"
-msgstr "Hochseetörn"
+msgstr "Hochseesegler"
 
 #: apps/profiles/models.py:33
 msgid "Professional skipper"
@@ -938,25 +895,19 @@ msgid "Confirm Email Address"
 msgstr ""
 
 #: templates/account/email_confirm.html:13
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium text-"
 "sky-700 hover:underline\">%(email)s</a> is an email address for user "
 "%(user_display)s."
 msgstr ""
-"Schon ein Konto mit dieser E-Mail? <a href=\"%(login_url)s\" class=\"font-"
-"medium text-sky-700 hover:underline\">Melde dich an</a> und verknüpfe es in "
-"deinem Profil."
+"Bitte bestätige, dass <a href=\"mailto:%(email)s\" class=\"font-medium "
+"text-sky-700 hover:underline\">%(email)s</a> eine E-Mail-Adresse von "
+"%(user_display)s ist."
 
 #: templates/account/email_confirm.html:18
-#, fuzzy
-#| msgid "Confirm deletion"
 msgid "Confirm"
-msgstr "Löschen bestätigen"
+msgstr "Bestätigen"
 
 #: templates/account/email_confirm.html:23
 #, python-format
@@ -966,19 +917,15 @@ msgid ""
 msgstr ""
 
 #: templates/account/email_confirm.html:29
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "This email confirmation link expired or is invalid. Please <a "
 "href=\"%(email_url)s\" class=\"font-medium text-sky-700 "
 "hover:underline\">issue a new email confirmation request</a>."
 msgstr ""
-"Schon ein Konto mit dieser E-Mail? <a href=\"%(login_url)s\" class=\"font-"
-"medium text-sky-700 hover:underline\">Melde dich an</a> und verknüpfe es in "
-"deinem Profil."
+"Dieser Bestätigungslink ist abgelaufen oder ungültig. Bitte <a "
+"href=\"%(email_url)s\" class=\"font-medium text-sky-700 "
+"hover:underline\">fordere eine neue Bestätigungsmail an</a>."
 
 #: templates/account/login.html:4 templates/account/login.html:7
 #: templates/account/login.html:28
@@ -1416,10 +1363,8 @@ msgid ""
 msgstr ""
 
 #: templates/core/cloudy.html:46
-#, fuzzy
-#| msgid "View plans"
 msgid "Two plans"
-msgstr "Angebote ansehen"
+msgstr "Zwei Tarife"
 
 #: templates/core/cloudy.html:48
 msgid ""
@@ -1503,10 +1448,8 @@ msgid "Round-trip cruise sessions in port — apply for a place on a listing."
 msgstr ""
 
 #: templates/core/home.html:94
-#, fuzzy
-#| msgid "Browse listings"
 msgid "Browse training listings"
-msgstr "Inserate ansehen"
+msgstr "Trainingsinserate ansehen"
 
 #: templates/core/home.html:98
 msgid "Popular routes"
@@ -1894,10 +1837,8 @@ msgid "Send proposal"
 msgstr ""
 
 #: templates/listings/detail.html:57
-#, fuzzy
-#| msgid "Applications"
 msgid "Send application"
-msgstr "Bewerbungen"
+msgstr "Bewerbung senden"
 
 #: templates/listings/detail.html:67
 msgid "Applications"
@@ -2014,10 +1955,8 @@ msgid "Route on the map"
 msgstr "Route auf der Karte"
 
 #: templates/listings/form.html:47
-#, fuzzy
-#| msgid "Route on the map"
 msgid "Place on the map"
-msgstr "Route auf der Karte"
+msgstr "Ort auf der Karte"
 
 #: templates/listings/form.html:51
 msgid "Clear route"
@@ -2061,6 +2000,9 @@ msgid ""
 "in search only while the author has an active Crew Pass (welcome month or "
 "paid plan). Skippers are always listed."
 msgstr ""
+"Filtern nach Inseratstyp, Hafen, Programm und ISO-Wochen. Mitsegler-Inserate "
+"erscheinen in der Suche nur, solange der Autor einen aktiven Crew Pass hat "
+"(Willkommensmonat oder bezahlter Tarif). Skipper werden immer angezeigt."
 
 #: templates/listings/search.html:36
 msgid "Reset"
@@ -2099,30 +2041,24 @@ msgid "Select a conversation."
 msgstr "Wähle eine Unterhaltung."
 
 #: templates/profiles/detail.html:24
-#, fuzzy
-#| msgid "Profile completion"
 msgid "Profile completed at"
-msgstr "Profilvollständigkeit"
+msgstr "Profil ausgefüllt zu"
 
 #: templates/profiles/detail.html:29
 msgid "Milles"
 msgstr "Seemeilen"
 
 #: templates/profiles/detail.html:30
-#, fuzzy
-#| msgid "Ocean crossings"
 msgid "Crossings"
-msgstr "Ozeanüberquerungen"
+msgstr "Überfahrten"
 
 #: templates/profiles/detail.html:51
 msgid "Reviews"
 msgstr ""
 
 #: templates/profiles/detail.html:56
-#, fuzzy
-#| msgid "Boat"
 msgid "Boats"
-msgstr "Boot"
+msgstr "Boote"
 
 #: templates/profiles/detail.html:69
 msgid "Reviews after sailing"
@@ -2173,21 +2109,20 @@ msgid "Identity"
 msgstr "Identität"
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "You can contact other members and apply to listings."
 msgid ""
 "You can contact other members, apply to listings, and keep crew listings "
 "visible in search."
 msgstr ""
-"Du kannst andere Mitglieder anschreiben und dich auf Inserate bewerben."
+"Du kannst andere Mitglieder anschreiben, dich auf Inserate bewerben und "
+"Mitsegler-Inserate in der Suche sichtbar halten."
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "A Crew Pass is required to contact members and apply."
 msgid ""
 "A Crew Pass is required to contact members, apply, and show crew listings in "
 "search."
-msgstr "Zum Anschreiben und Bewerben brauchst du einen Crew Pass."
+msgstr ""
+"Zum Anschreiben, Bewerben und Anzeigen von Mitsegler-Inseraten in der Suche "
+"brauchst du einen Crew Pass."
 
 #: templates/profiles/edit.html:59
 msgid "View plans"
@@ -2406,3 +2341,4 @@ msgstr "Brauchst du Hilfe? Schreib uns an"
 
 #~ msgid "Avis après navigation"
 #~ msgstr "Bewertungen nach der Fahrt"
+

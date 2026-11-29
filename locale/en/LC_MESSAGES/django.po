@@ -19,8 +19,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: apps/billing/models.py:10 apps/billing/services.py:68
-#, fuzzy
-#| msgid "Crew Pass — season"
 msgid "Crew Pass — welcome month"
 msgstr "Crew Pass — welcome month"
 
@@ -46,8 +44,7 @@ msgid "Staff access"
 msgstr "Staff access"
 
 #: apps/billing/services.py:64
-#, fuzzy, python-format
-#| msgid "Crew Pass — season active until %(date)s"
+#, python-format
 msgid "Crew Pass — welcome month until %(date)s"
 msgstr "Crew Pass — welcome month until %(date)s"
 
@@ -199,15 +196,11 @@ msgstr "All"
 
 #: apps/listings/forms.py:14 templates/core/home.html:33
 #: templates/listings/search.html:14
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captain / skipper looking for crew"
 msgstr "Captain / skipper looking for crew"
 
 #: apps/listings/forms.py:15 templates/core/home.html:34
 #: templates/listings/search.html:15
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a boat to cross"
 msgstr "Crew looking for a boat to cross"
 
@@ -278,22 +271,16 @@ msgid "Berths available"
 msgstr "Berths available"
 
 #: apps/listings/forms.py:96
-#, fuzzy
-#| msgid "Daily contribution (€)"
 msgid "Daily contribution requested (€)"
-msgstr "Daily contribution (€)"
+msgstr "Daily contribution requested (€)"
 
 #: apps/listings/forms.py:97
-#, fuzzy
-#| msgid "Minimum level"
 msgid "Minimum level required"
-msgstr "Minimum level"
+msgstr "Minimum level required"
 
 #: apps/listings/forms.py:99
-#, fuzzy
-#| msgid "Requirements"
 msgid "Requirements for crew"
-msgstr "Requirements"
+msgstr "Requirements for crew"
 
 #: apps/listings/forms.py:100
 msgid "Route flexibility (nm)"
@@ -316,10 +303,8 @@ msgid "Places available"
 msgstr "Places available"
 
 #: apps/listings/forms.py:114
-#, fuzzy
-#| msgid "Languages spoken"
 msgid "Languages I speak"
-msgstr "Languages spoken"
+msgstr "Languages I speak"
 
 #: apps/listings/forms.py:115
 msgid "What I'm looking for on board"
@@ -387,10 +372,8 @@ msgid "To filter by date, enter the year and both weeks (from / to)."
 msgstr "To filter by date, enter the year and both weeks (from / to)."
 
 #: apps/listings/forms.py:318
-#, fuzzy
-#| msgid "Message to the skipper"
 msgid "Message to the crew member"
-msgstr "Message to the skipper"
+msgstr "Message to the crew member"
 
 #: apps/listings/forms.py:320
 msgid "Describe your boat, experience, and what you can offer…"
@@ -426,10 +409,8 @@ msgid "Sail with Me — new listings for your alert"
 msgstr "Sail with Me — new listings for your alert"
 
 #: apps/listings/models.py:35 templates/listings/form.html:20
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "I have a boat — looking for crew"
-msgstr "Looking for crew"
+msgstr "I have a boat — looking for crew"
 
 #: apps/listings/models.py:36 templates/listings/form.html:25
 msgid "Looking for a berth"
@@ -532,14 +513,10 @@ msgid "Fix your search criteria."
 msgstr "Fix your search criteria."
 
 #: apps/listings/views.py:61 templates/core/home.html:64
-#, fuzzy
-#| msgid "Looking for crew"
 msgid "Captains looking for crew"
 msgstr "Captains looking for crew"
 
 #: apps/listings/views.py:62 templates/core/home.html:66
-#, fuzzy
-#| msgid "Looking for a berth"
 msgid "Crew looking for a crossing"
 msgstr "Crew looking for a crossing"
 
@@ -875,10 +852,8 @@ msgid "To confirm this is correct, use the button below."
 msgstr "To confirm this is correct, use the button below."
 
 #: templates/account/email/email_confirmation_message.html:14
-#, fuzzy
-#| msgid "Confirm deletion"
 msgid "Confirm email"
-msgstr "Confirm deletion"
+msgstr "Confirm email"
 
 #: templates/account/email/password_reset_key_message.html:5
 msgid ""
@@ -928,25 +903,19 @@ msgid "Confirm Email Address"
 msgstr "Confirm Email Address"
 
 #: templates/account/email_confirm.html:13
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium text-"
 "sky-700 hover:underline\">%(email)s</a> is an email address for user "
 "%(user_display)s."
 msgstr ""
-"Already registered with this email? <a href=\"%(login_url)s\" class=\"font-"
-"medium text-sky-700 hover:underline\">Log in</a> and link it from your "
-"profile."
+"Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium "
+"text-sky-700 hover:underline\">%(email)s</a> is an email address for user "
+"%(user_display)s."
 
 #: templates/account/email_confirm.html:18
-#, fuzzy
-#| msgid "Confirm deletion"
 msgid "Confirm"
-msgstr "Confirm deletion"
+msgstr "Confirm"
 
 #: templates/account/email_confirm.html:23
 #, python-format
@@ -958,19 +927,15 @@ msgstr ""
 "account."
 
 #: templates/account/email_confirm.html:29
-#, fuzzy, python-format
-#| msgid ""
-#| "Already registered with this email? <a href=\"%(login_url)s\" "
-#| "class=\"font-medium text-sky-700 hover:underline\">Log in</a> and link it "
-#| "from your profile."
+#, python-format
 msgid ""
 "This email confirmation link expired or is invalid. Please <a "
 "href=\"%(email_url)s\" class=\"font-medium text-sky-700 "
 "hover:underline\">issue a new email confirmation request</a>."
 msgstr ""
-"Already registered with this email? <a href=\"%(login_url)s\" class=\"font-"
-"medium text-sky-700 hover:underline\">Log in</a> and link it from your "
-"profile."
+"This email confirmation link expired or is invalid. Please <a "
+"href=\"%(email_url)s\" class=\"font-medium text-sky-700 hover:underline\">issue "
+"a new email confirmation request</a>."
 
 #: templates/account/login.html:4 templates/account/login.html:7
 #: templates/account/login.html:28
@@ -1432,10 +1397,8 @@ msgstr ""
 "Import of a logbook already kept elsewhere, from Excel, CSV, or another file."
 
 #: templates/core/cloudy.html:46
-#, fuzzy
-#| msgid "View plans"
 msgid "Two plans"
-msgstr "View plans"
+msgstr "Two plans"
 
 #: templates/core/cloudy.html:48
 msgid ""
@@ -1563,23 +1526,18 @@ msgstr "You received a new application on your listing « %(title)s »."
 
 #: templates/emails/listings/application_received.html:8
 #: templates/emails/listings/application_received.txt:3
-#, fuzzy, python-format
-#| msgid "Applications"
+#, python-format
 msgid "Applicant: %(name)s"
-msgstr "Applications"
+msgstr "Applicant: %(name)s"
 
 #: templates/emails/listings/application_received.html:11
 #: templates/emails/listings/application_received.txt:6
-#, fuzzy
-#| msgid "Messages"
 msgid "Message:"
-msgstr "Messages"
+msgstr "Message:"
 
 #: templates/emails/listings/application_received.html:14
-#, fuzzy
-#| msgid "New listing"
 msgid "View the listing"
-msgstr "New listing"
+msgstr "View the listing"
 
 #: templates/emails/listings/application_received.txt:10
 #, python-format
@@ -1910,10 +1868,8 @@ msgid "Send proposal"
 msgstr "Send proposal"
 
 #: templates/listings/detail.html:57
-#, fuzzy
-#| msgid "Applications"
 msgid "Send application"
-msgstr "Applications"
+msgstr "Send application"
 
 #: templates/listings/detail.html:67
 msgid "Applications"
@@ -2184,8 +2140,6 @@ msgid "Identity"
 msgstr "Identity"
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "You can contact other members and apply to listings."
 msgid ""
 "You can contact other members, apply to listings, and keep crew listings "
 "visible in search."
@@ -2194,12 +2148,12 @@ msgstr ""
 "visible in search."
 
 #: templates/profiles/edit.html:55
-#, fuzzy
-#| msgid "A Crew Pass is required to contact members and apply."
 msgid ""
 "A Crew Pass is required to contact members, apply, and show crew listings in "
 "search."
-msgstr "A Crew Pass is required to contact members and apply."
+msgstr ""
+"A Crew Pass is required to contact members, apply, and show crew listings in "
+"search."
 
 #: templates/profiles/edit.html:59
 msgid "View plans"
@@ -2399,3 +2353,4 @@ msgstr "Need help? Write to us at"
 
 #~ msgid "Route · Dates · Crew · Details"
 #~ msgstr "Route · Dates · Crew · Details"
+
