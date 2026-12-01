@@ -14,6 +14,14 @@
     </p>
   {% endif %}
 
+  <p>
+    {% url 'privacy' as privacy_url %}
+    {% blocktrans %}
+    Le traitement des données personnelles et la demande de suppression sont décrits dans la
+    <a href="{{ privacy_url }}">politique de confidentialité</a>.
+    {% endblocktrans %}
+  </p>
+
   <section>
     <h2>{% trans "Legal notice" %}</h2>
     <p>
@@ -94,9 +102,13 @@
   <section>
     <h2>{% trans "Personal data" %}</h2>
     <p>
+      {% url 'privacy' as privacy_url %}
       {% blocktrans %}
       Les données collectées sont nécessaires au fonctionnement du service (compte, profil, annonces, messagerie).
-      Pour toute demande relative à vos données, contactez SAS CLOUDY à contact@cloudy.fr.
+      Leur traitement, vos droits et la procédure de suppression sont décrits dans la
+      <a href="{{ privacy_url }}">politique de confidentialité</a>.
+      Pour demander la suppression de vos données, écrivez à
+      <a href="mailto:contact@sailwithme.net">contact@sailwithme.net</a>.
       {% endblocktrans %}
     </p>
   </section>

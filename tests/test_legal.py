@@ -7,6 +7,25 @@ def test_cgu_page(client):
     response = client.get(reverse("cgu"))
     assert response.status_code == 200
     assert b"SAS CLOUDY" in response.content
+    assert reverse("privacy") in response.content.decode()
+
+
+@pytest.mark.django_db
+def test_privacy_page(client):
+    response = client.get(reverse("privacy"))
+    assert response.status_code == 200
+    body = response.content.decode()
+    assert "SAS CLOUDY" in body
+    assert "mailto:contact@sailwithme.net" in body
+    assert "contact@sailwithme.net" in body
+    french = client.get(reverse("privacy"), HTTP_ACCEPT_LANGUAGE="fr")
+    french_body = french.content.decode()
+    assert "Politique de confidentialité" in french_body
+    assert "Suppression de mes données" in french_body
+    assert reverse("privacy") in client.get(reverse("home")).content.decode()
+    signup = client.get(reverse("account_signup"))
+    assert reverse("privacy") in signup.content.decode()
+    assert reverse("cgu") in signup.content.decode()
 
 
 @pytest.mark.django_db

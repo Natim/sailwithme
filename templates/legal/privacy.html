@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Privacy policy" %} — {{ SITE_NAME }}{% endblock %}
+
+{% block content %}
+<article class="mx-auto max-w-3xl space-y-8 rounded-xl border bg-white p-8 shadow-sm prose prose-slate">
+  <h1 class="text-3xl font-bold text-sky-900">{% trans "Privacy policy" %}</h1>
+  <p class="text-sm text-slate-500">{% trans "Last updated" %} : {% now "Y-m-d" %}</p>
+  {% get_current_language as LANG %}
+  {% if LANG != "fr" %}
+    <p class="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+      {% trans "This translation is for information only; the French version is authoritative." %}
+    </p>
+  {% endif %}
+
+  <p>
+    {% url 'cgu' as cgu_url %}
+    {% blocktrans %}
+    La présente politique de confidentialité complète les <a href="{{ cgu_url }}">conditions générales d'utilisation</a>
+    de {{ SITE_NAME }}. Elle décrit les données personnelles traitées par SAS CLOUDY et la façon d'en demander la suppression.
+    {% endblocktrans %}
+  </p>
+
+  <section>
+    <h2>{% trans "Data controller" %}</h2>
+    <p>
+      {% blocktrans %}
+      Le responsable du traitement est la société <strong>SAS CLOUDY</strong>,
+      22 rue du Temple de Blosne, 35136 Saint-Jacques-de-la-Lande, France
+      (SIRET 920 374 477 00015).
+      Pour toute question relative à vos données personnelles, écrivez à
+      <a href="mailto:contact@sailwithme.net">contact@sailwithme.net</a>.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Data we collect" %}</h2>
+    <p>
+      {% blocktrans %}
+      Selon votre usage du service, SAS CLOUDY traite les données de compte (adresse e-mail, mot de passe sous forme
+      d'empreinte, nom, numéro de téléphone, langue), le profil (pseudonyme, photo, biographie, nationalité, langues,
+      port d'attache, expérience, certifications, compétences et préférences), ainsi que les contenus que vous publiez
+      (bateaux, annonces, candidatures, messages et avis).
+      {% endblocktrans %}
+    </p>
+    <p>
+      {% blocktrans %}
+      Les paiements sont traités par Stripe : SAS CLOUDY conserve la formule souscrite et les identifiants de transaction,
+      mais pas les données de carte. Si vous vous connectez avec Google ou Facebook, SAS CLOUDY reçoit l'identifiant,
+      l'adresse e-mail et le nom communiqués par ce service. Des données techniques (adresse IP, journaux, cookie de
+      session et cookie de langue) sont également traitées pour la sécurité et le fonctionnement du site.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Purposes" %}</h2>
+    <p>
+      {% blocktrans %}
+      Ces données servent à créer et gérer votre compte, à afficher votre profil et vos annonces, à mettre en relation
+      skippers et équipiers, à acheminer la messagerie, à traiter les paiements, à prévenir les abus et à respecter
+      les obligations légales de SAS CLOUDY.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Recipients" %}</h2>
+    <p>
+      {% blocktrans %}
+      Les informations que vous rendez publiques (profil visible, annonces, avis) sont accessibles aux autres utilisateurs.
+      Les messages ne sont accessibles qu'aux participants de la conversation. Stripe reçoit les données nécessaires au
+      paiement. Google ou Facebook ne reçoivent des données que si vous choisissez de vous connecter par leur intermédiaire.
+      L'hébergeur du site et les personnes habilitées de SAS CLOUDY peuvent accéder aux données pour faire fonctionner le service.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Retention" %}</h2>
+    <p>
+      {% blocktrans %}
+      Les données du compte et du profil sont conservées tant que le compte est actif. Après une demande de suppression,
+      elles sont effacées ou anonymisées dans un délai d'un mois, sauf obligation légale de conservation, notamment pour
+      les pièces de facturation. Les messages et avis déjà échangés avec d'autres utilisateurs peuvent être conservés
+      de façon anonymisée lorsque leur suppression porterait atteinte aux droits de ces personnes.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Your rights and data deletion" %}</h2>
+    <p>
+      {% blocktrans %}
+      Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement,
+      leur portabilité, ou vous opposer à un traitement fondé sur l'intérêt légitime.
+      {% endblocktrans %}
+    </p>
+    <p>
+      {% blocktrans %}
+      Pour demander la suppression de vos données, envoyez un e-mail à
+      <a href="mailto:contact@sailwithme.net">contact@sailwithme.net</a>
+      depuis l'adresse associée à votre compte, avec pour objet « Suppression de mes données ».
+      Indiquez l'adresse e-mail du compte concerné. SAS CLOUDY peut vous demander une confirmation afin de vérifier
+      qu'il s'agit bien de vous. La demande est traitée dans un délai d'un mois : le compte est fermé et les données
+      personnelles associées sont effacées ou anonymisées, sous réserve des données que la loi impose de conserver.
+      {% endblocktrans %}
+    </p>
+    <p>
+      {% blocktrans %}
+      Vous pouvez aussi introduire une réclamation auprès de la
+      <a href="https://www.cnil.fr/" target="_blank" rel="noopener">CNIL</a>.
+      {% endblocktrans %}
+    </p>
+  </section>
+
+  <section>
+    <h2>{% trans "Cookies" %}</h2>
+    <p>
+      {% blocktrans %}
+      Le site utilise uniquement des cookies nécessaires au fonctionnement : session de connexion, protection contre
+      les requêtes frauduleuses et mémorisation de la langue. Aucun cookie publicitaire n'est déposé.
+      {% endblocktrans %}
+    </p>
+  </section>
+</article>
+{% endblock %}

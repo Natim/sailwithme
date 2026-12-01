@@ -82,7 +82,8 @@ def stripe_webhook(request):
 
     if event["type"] == "checkout.session.completed":
         session = event["data"]["object"]
-        meta = session.get("metadata") or {}
+        # Stripe objects are not dicts; .get() raises AttributeError.
+        meta = session.to_dict().get("metadata") or {}
         from apps.accounts.models import User
 
         user = User.objects.filter(pk=meta.get("user_id")).first()

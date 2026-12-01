@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 08:17+0000\n"
+"POT-Creation-Date: 2026-12-01 19:42+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -404,7 +404,7 @@ msgstr "Mediterranean (May–Oct.)"
 msgid "Weeks %(from)s–%(to)s, %(year)s"
 msgstr "Weeks %(from)s–%(to)s, %(year)s"
 
-#: apps/listings/management/commands/send_search_alerts.py:77
+#: apps/listings/management/commands/send_search_alerts.py:75
 msgid "Sail with Me — new listings for your alert"
 msgstr "Sail with Me — new listings for your alert"
 
@@ -795,6 +795,63 @@ msgstr "Thanks for your review."
 msgid "Reply published."
 msgstr "Reply published."
 
+#: templates/500.html:8
+msgid "Sail with Me — Error 500"
+msgstr "Sail with Me — Error 500"
+
+#: templates/500.html:136 templates/500.html:180 templates/base.html:53
+#: templates/base.html:93 templates/base.html:143
+#: templates/listings/search.html:7
+msgid "Listings"
+msgstr "Listings"
+
+#: templates/500.html:137 templates/base.html:54
+msgid "Crew members"
+msgstr "Crew members"
+
+#: templates/500.html:138 templates/base.html:55
+msgid "FAQ"
+msgstr "FAQ"
+
+#: templates/500.html:142
+msgid "Error 500. The crossing is delayed for technical reasons."
+msgstr "Error 500. The crossing is delayed for technical reasons."
+
+#: templates/500.html:145
+msgid ""
+"Ladies and gentlemen, your skipper speaking … the crossing is delayed for "
+"technical reasons."
+msgstr ""
+"Ladies and gentlemen, your skipper speaking … the crossing is delayed for "
+"technical reasons."
+
+#: templates/500.html:146
+msgid "Error 500"
+msgstr "Error 500"
+
+#: templates/500.html:172
+msgid "Back to home"
+msgstr "Back to home"
+
+#: templates/500.html:178
+msgid "Need help? Write to us at"
+msgstr "Need help? Write to us at"
+
+#: templates/500.html:181 templates/base.html:144
+#: templates/billing/pricing.html:5
+msgid "Pricing"
+msgstr "Pricing"
+
+#: templates/500.html:182 templates/base.html:152 templates/legal/cgu.html:4
+#: templates/legal/cgu.html:8
+msgid "Terms of use"
+msgstr "Terms of use"
+
+#: templates/500.html:183 templates/base.html:153
+#: templates/legal/privacy.html:4 templates/legal/privacy.html:8
+msgid "Privacy policy"
+msgstr "Privacy policy"
+
 #: templates/account/base_entrance.html:5
 msgid "Compte"
 msgstr "Compte"
@@ -891,7 +948,7 @@ msgstr "If it was you, you can sign up for an account using the button below."
 
 #: templates/account/email/unknown_account_message.html:9
 #: templates/account/login.html:10 templates/account/signup.html:4
-#: templates/account/signup.html:7 templates/account/signup.html:32
+#: templates/account/signup.html:7 templates/account/signup.html:33
 #: templates/base.html:80 templates/base.html:106
 #: templates/socialaccount/signup.html:29
 msgid "Sign up"
@@ -909,8 +966,8 @@ msgid ""
 "sky-700 hover:underline\">%(email)s</a> is an email address for user "
 "%(user_display)s."
 msgstr ""
-"Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium "
-"text-sky-700 hover:underline\">%(email)s</a> is an email address for user "
+"Please confirm that <a href=\"mailto:%(email)s\" class=\"font-medium text-"
+"sky-700 hover:underline\">%(email)s</a> is an email address for user "
 "%(user_display)s."
 
 #: templates/account/email_confirm.html:18
@@ -934,13 +991,13 @@ msgid ""
 "hover:underline\">issue a new email confirmation request</a>."
 msgstr ""
 "This email confirmation link expired or is invalid. Please <a "
-"href=\"%(email_url)s\" class=\"font-medium text-sky-700 hover:underline\">issue "
-"a new email confirmation request</a>."
+"href=\"%(email_url)s\" class=\"font-medium text-sky-700 "
+"hover:underline\">issue a new email confirmation request</a>."
 
 #: templates/account/login.html:4 templates/account/login.html:7
 #: templates/account/login.html:28
 #: templates/account/password_reset_from_key_done.html:11
-#: templates/account/signup.html:14 templates/account/signup_closed.html:11
+#: templates/account/signup.html:15 templates/account/signup_closed.html:11
 #: templates/account/verification_sent.html:13 templates/base.html:79
 #: templates/base.html:105
 msgid "Log in"
@@ -1024,18 +1081,18 @@ msgstr "Cancel"
 msgid "Your password is now changed."
 msgstr "Your password is now changed."
 
-#: templates/account/signup.html:10
+#: templates/account/signup.html:11
 #, python-format
 msgid ""
 "En créant un compte, tu acceptes les <a href=\"%(cgu_url)s\" class=\"text-"
 "lagoon hover:underline\" target=\"_blank\" rel=\"noopener\">conditions "
-"générales d'utilisation</a> de %(SITE_NAME)s, édité par SAS CLOUDY."
+"générales d'utilisation</a> et la <a href=\"%(privacy_url)s\" class=\"text-"
+"lagoon hover:underline\" target=\"_blank\" rel=\"noopener\">politique de "
+"confidentialité</a> de %(SITE_NAME)s, édité par SAS CLOUDY."
 msgstr ""
-"By creating an account, you accept the <a href=\"%(cgu_url)s\" class=\"text-"
-"lagoon hover:underline\" target=\"_blank\" rel=\"noopener\">terms of use</a> "
-"of %(SITE_NAME)s, published by SAS CLOUDY."
+"By creating an account, you accept the <a href=\"%(cgu_url)s\" class=\"text-lagoon hover:underline\" target=\"_blank\" rel=\"noopener\">terms of use</a> and the <a href=\"%(privacy_url)s\" class=\"text-lagoon hover:underline\" target=\"_blank\" rel=\"noopener\">privacy policy</a> of %(SITE_NAME)s, published by SAS CLOUDY."
 
-#: templates/account/signup.html:13
+#: templates/account/signup.html:14
 msgid "Already registered?"
 msgstr "Already registered?"
 
@@ -1091,19 +1148,6 @@ msgstr ""
 "your main inbox, check your spam folder. Please contact us if you do not "
 "receive the verification email within a few minutes."
 
-#: templates/base.html:53 templates/base.html:93 templates/base.html:143
-#: templates/listings/search.html:7
-msgid "Listings"
-msgstr "Listings"
-
-#: templates/base.html:54
-msgid "Crew members"
-msgstr "Crew members"
-
-#: templates/base.html:55
-msgid "FAQ"
-msgstr "FAQ"
-
 #: templates/base.html:58 templates/base.html:99
 #: templates/messaging/inbox.html:5
 msgid "Messages"
@@ -1157,10 +1201,6 @@ msgstr "Find your crew. Cross the ocean."
 msgid "Product"
 msgstr "Product"
 
-#: templates/base.html:144 templates/billing/pricing.html:5
-msgid "Pricing"
-msgstr "Pricing"
-
 #: templates/base.html:145
 msgid "FAQ / Safety"
 msgstr "FAQ / Safety"
@@ -1172,11 +1212,6 @@ msgstr "Cloudy logbook"
 #: templates/base.html:150
 msgid "Legal"
 msgstr "Legal"
-
-#: templates/base.html:152 templates/legal/cgu.html:4
-#: templates/legal/cgu.html:8
-msgid "Terms of use"
-msgstr "Terms of use"
 
 #: templates/billing/pricing.html:6
 msgid "No commission on on-board cost sharing."
@@ -1552,11 +1587,11 @@ msgid_plural "%(count)s new listings match your saved alert:"
 msgstr[0] "One new listing matches your saved alert:"
 msgstr[1] "%(count)s new listings match your saved alert:"
 
-#: templates/legal/cgu.html:9
+#: templates/legal/cgu.html:9 templates/legal/privacy.html:9
 msgid "Last updated"
 msgstr "Last updated"
 
-#: templates/legal/cgu.html:13
+#: templates/legal/cgu.html:13 templates/legal/privacy.html:13
 msgid ""
 "This translation is for information only; the French version is "
 "authoritative."
@@ -1564,11 +1599,22 @@ msgstr ""
 "This translation is for information only; the French version is "
 "authoritative."
 
-#: templates/legal/cgu.html:18
+#: templates/legal/cgu.html:19
+#, python-format
+msgid ""
+"\n"
+"    Le traitement des données personnelles et la demande de suppression sont "
+"décrits dans la\n"
+"    <a href=\"%(privacy_url)s\">politique de confidentialité</a>.\n"
+"    "
+msgstr ""
+"\nHow personal data is processed and how to request deletion are described in the <a href=\"%(privacy_url)s\">privacy policy</a>."
+
+#: templates/legal/cgu.html:26
 msgid "Legal notice"
 msgstr "Legal notice"
 
-#: templates/legal/cgu.html:20
+#: templates/legal/cgu.html:28
 #, python-format
 msgid ""
 "\n"
@@ -1585,7 +1631,7 @@ msgstr ""
 "involved:\n"
 "      "
 
-#: templates/legal/cgu.html:26
+#: templates/legal/cgu.html:34
 #, python-format
 msgid ""
 "\n"
@@ -1600,23 +1646,23 @@ msgstr ""
 "      the provider of the services described in these terms.\n"
 "      "
 
-#: templates/legal/cgu.html:36
+#: templates/legal/cgu.html:44
 msgid "Email"
 msgstr "Email"
 
-#: templates/legal/cgu.html:39
+#: templates/legal/cgu.html:47
 msgid "Publisher"
 msgstr "Publisher"
 
-#: templates/legal/cgu.html:40
+#: templates/legal/cgu.html:48
 msgid "Webmaster"
 msgstr "Webmaster"
 
-#: templates/legal/cgu.html:45
+#: templates/legal/cgu.html:53
 msgid "Purpose of the service"
 msgstr "Purpose of the service"
 
-#: templates/legal/cgu.html:47
+#: templates/legal/cgu.html:55
 #, python-format
 msgid ""
 "\n"
@@ -1637,11 +1683,11 @@ msgstr ""
 "commercial intermediary for passenger transport.\n"
 "      "
 
-#: templates/legal/cgu.html:57
+#: templates/legal/cgu.html:65
 msgid "Cost sharing and regulations"
 msgstr "Cost sharing and regulations"
 
-#: templates/legal/cgu.html:59
+#: templates/legal/cgu.html:67
 msgid ""
 "\n"
 "      Toute participation aux frais de bord annoncée sur la plateforme doit "
@@ -1669,7 +1715,7 @@ msgstr ""
 "      between the parties.\n"
 "      "
 
-#: templates/legal/cgu.html:69
+#: templates/legal/cgu.html:77
 msgid ""
 "Training fees published on Training listings are set and collected by the "
 "organizer. SAS CLOUDY is not a sailing school or training provider."
@@ -1677,17 +1723,17 @@ msgstr ""
 "Training fees published on Training listings are set and collected by the "
 "organizer. SAS CLOUDY is not a sailing school or training provider."
 
-#: templates/legal/cgu.html:74
+#: templates/legal/cgu.html:82
 msgid "Accounts and content"
 msgstr "Accounts and content"
 
-#: templates/legal/cgu.html:76
+#: templates/legal/cgu.html:84
 msgid ""
 "You are responsible for information on your profile, listings, and messages."
 msgstr ""
 "You are responsible for information on your profile, listings, and messages."
 
-#: templates/legal/cgu.html:77
+#: templates/legal/cgu.html:85
 msgid ""
 "SAS CLOUDY may suspend or delete an account in case of fraud, harassment, "
 "illegal content, or breach of these terms."
@@ -1695,15 +1741,15 @@ msgstr ""
 "SAS CLOUDY may suspend or delete an account in case of fraud, harassment, "
 "illegal content, or breach of these terms."
 
-#: templates/legal/cgu.html:78
+#: templates/legal/cgu.html:86
 msgid "Post-sail reviews reflect users' opinions and do not bind SAS CLOUDY."
 msgstr "Post-sail reviews reflect users' opinions and do not bind SAS CLOUDY."
 
-#: templates/legal/cgu.html:83
+#: templates/legal/cgu.html:91
 msgid "Paid plans"
 msgstr "Paid plans"
 
-#: templates/legal/cgu.html:85
+#: templates/legal/cgu.html:93
 msgid ""
 "\n"
 "      Les tarifs (Crew Pass, Skipper+, vérification d'identité) sont "
@@ -1723,31 +1769,30 @@ msgstr ""
 "      SAS CLOUDY may change its prices for future subscriptions.\n"
 "      "
 
-#: templates/legal/cgu.html:95
+#: templates/legal/cgu.html:103
 msgid "Personal data"
 msgstr "Personal data"
 
-#: templates/legal/cgu.html:97
+#: templates/legal/cgu.html:106
+#, python-format
 msgid ""
 "\n"
 "      Les données collectées sont nécessaires au fonctionnement du service "
 "(compte, profil, annonces, messagerie).\n"
-"      Pour toute demande relative à vos données, contactez SAS CLOUDY à "
-"contact@cloudy.fr.\n"
+"      Leur traitement, vos droits et la procédure de suppression sont "
+"décrits dans la\n"
+"      <a href=\"%(privacy_url)s\">politique de confidentialité</a>.\n"
+"      Pour demander la suppression de vos données, écrivez à\n"
+"      <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a>.\n"
 "      "
 msgstr ""
-"\n"
-"      Data collected is required to operate the service (account, profile, "
-"listings, messaging).\n"
-"      For any request regarding your data, contact SAS CLOUDY at "
-"contact@cloudy.fr.\n"
-"      "
+"\nData collected is required to operate the service (account, profile, listings, messaging). How it is processed, your rights, and the deletion procedure are described in the <a href=\"%(privacy_url)s\">privacy policy</a>. To request deletion of your data, write to <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a>."
 
-#: templates/legal/cgu.html:105
+#: templates/legal/cgu.html:117
 msgid "Limitation of liability"
 msgstr "Limitation of liability"
 
-#: templates/legal/cgu.html:107
+#: templates/legal/cgu.html:119
 msgid ""
 "\n"
 "      Le service est fourni « en l'état ». SAS CLOUDY ne garantit pas la "
@@ -1766,11 +1811,11 @@ msgstr ""
 "      equipment, boarding agreement).\n"
 "      "
 
-#: templates/legal/cgu.html:116
+#: templates/legal/cgu.html:128
 msgid "Intellectual property"
 msgstr "Intellectual property"
 
-#: templates/legal/cgu.html:118
+#: templates/legal/cgu.html:130
 msgid ""
 "\n"
 "      Le nom « Sail with Me », la charte graphique du site (hors code) et "
@@ -1794,11 +1839,11 @@ msgstr ""
 "visual identity.\n"
 "      "
 
-#: templates/legal/cgu.html:129
+#: templates/legal/cgu.html:141
 msgid "Applicable law"
 msgstr "Applicable law"
 
-#: templates/legal/cgu.html:131
+#: templates/legal/cgu.html:143
 msgid ""
 "\n"
 "      Les présentes conditions sont soumises au droit français. En cas de "
@@ -1813,6 +1858,179 @@ msgstr ""
 "      the courts with jurisdiction over SAS CLOUDY's registered office shall "
 "have exclusive jurisdiction, unless mandatory law provides otherwise.\n"
 "      "
+
+#: templates/legal/privacy.html:19
+#, python-format
+msgid ""
+"\n"
+"    La présente politique de confidentialité complète les <a "
+"href=\"%(cgu_url)s\">conditions générales d'utilisation</a>\n"
+"    de %(SITE_NAME)s. Elle décrit les données personnelles traitées par SAS "
+"CLOUDY et la façon d'en demander la suppression.\n"
+"    "
+msgstr ""
+"\nThis privacy policy supplements the <a href=\"%(cgu_url)s\">terms of use</a> of %(SITE_NAME)s. It describes the personal data processed by SAS CLOUDY and how to request its deletion."
+
+#: templates/legal/privacy.html:26
+msgid "Data controller"
+msgstr "Data controller"
+
+#: templates/legal/privacy.html:28
+msgid ""
+"\n"
+"      Le responsable du traitement est la société <strong>SAS CLOUDY</"
+"strong>,\n"
+"      22 rue du Temple de Blosne, 35136 Saint-Jacques-de-la-Lande, France\n"
+"      (SIRET 920 374 477 00015).\n"
+"      Pour toute question relative à vos données personnelles, écrivez à\n"
+"      <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a>.\n"
+"      "
+msgstr ""
+"\nThe data controller is <strong>SAS CLOUDY</strong>, 22 rue du Temple de Blosne, 35136 Saint-Jacques-de-la-Lande, France (SIRET 920 374 477 00015). For any question about your personal data, write to <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a>."
+
+#: templates/legal/privacy.html:39
+msgid "Data we collect"
+msgstr "Data we collect"
+
+#: templates/legal/privacy.html:41
+msgid ""
+"\n"
+"      Selon votre usage du service, SAS CLOUDY traite les données de compte "
+"(adresse e-mail, mot de passe sous forme\n"
+"      d'empreinte, nom, numéro de téléphone, langue), le profil (pseudonyme, "
+"photo, biographie, nationalité, langues,\n"
+"      port d'attache, expérience, certifications, compétences et "
+"préférences), ainsi que les contenus que vous publiez\n"
+"      (bateaux, annonces, candidatures, messages et avis).\n"
+"      "
+msgstr ""
+"\nDepending on how you use the service, SAS CLOUDY processes account data (email address, password as a hash, name, phone number, language), profile data (display name, photo, biography, nationality, languages, home port, experience, certifications, skills, and preferences), and the content you publish (boats, listings, applications, messages, and reviews)."
+
+#: templates/legal/privacy.html:49
+msgid ""
+"\n"
+"      Les paiements sont traités par Stripe : SAS CLOUDY conserve la formule "
+"souscrite et les identifiants de transaction,\n"
+"      mais pas les données de carte. Si vous vous connectez avec Google ou "
+"Facebook, SAS CLOUDY reçoit l'identifiant,\n"
+"      l'adresse e-mail et le nom communiqués par ce service. Des données "
+"techniques (adresse IP, journaux, cookie de\n"
+"      session et cookie de langue) sont également traitées pour la sécurité "
+"et le fonctionnement du site.\n"
+"      "
+msgstr ""
+"\nPayments are processed by Stripe: SAS CLOUDY keeps the subscribed plan and the transaction identifiers, but not card details. If you sign in with Google or Facebook, SAS CLOUDY receives the identifier, email address, and name provided by that service. Technical data (IP address, logs, session cookie, and language cookie) is also processed for the security and operation of the site."
+
+#: templates/legal/privacy.html:59
+msgid "Purposes"
+msgstr "Purposes"
+
+#: templates/legal/privacy.html:61
+msgid ""
+"\n"
+"      Ces données servent à créer et gérer votre compte, à afficher votre "
+"profil et vos annonces, à mettre en relation\n"
+"      skippers et équipiers, à acheminer la messagerie, à traiter les "
+"paiements, à prévenir les abus et à respecter\n"
+"      les obligations légales de SAS CLOUDY.\n"
+"      "
+msgstr ""
+"\nThis data is used to create and manage your account, display your profile and listings, match skippers and crew, deliver messages, process payments, prevent abuse, and meet SAS CLOUDY's legal obligations."
+
+#: templates/legal/privacy.html:70
+msgid "Recipients"
+msgstr "Recipients"
+
+#: templates/legal/privacy.html:72
+msgid ""
+"\n"
+"      Les informations que vous rendez publiques (profil visible, annonces, "
+"avis) sont accessibles aux autres utilisateurs.\n"
+"      Les messages ne sont accessibles qu'aux participants de la "
+"conversation. Stripe reçoit les données nécessaires au\n"
+"      paiement. Google ou Facebook ne reçoivent des données que si vous "
+"choisissez de vous connecter par leur intermédiaire.\n"
+"      L'hébergeur du site et les personnes habilitées de SAS CLOUDY peuvent "
+"accéder aux données pour faire fonctionner le service.\n"
+"      "
+msgstr ""
+"\nInformation you make public (visible profile, listings, reviews) is available to other users. Messages are available only to the participants in the conversation. Stripe receives the data required for payment. Google or Facebook receive data only if you choose to sign in through them. The site host and authorized SAS CLOUDY staff may access the data in order to operate the service."
+
+#: templates/legal/privacy.html:82
+msgid "Retention"
+msgstr "Retention"
+
+#: templates/legal/privacy.html:84
+msgid ""
+"\n"
+"      Les données du compte et du profil sont conservées tant que le compte "
+"est actif. Après une demande de suppression,\n"
+"      elles sont effacées ou anonymisées dans un délai d'un mois, sauf "
+"obligation légale de conservation, notamment pour\n"
+"      les pièces de facturation. Les messages et avis déjà échangés avec "
+"d'autres utilisateurs peuvent être conservés\n"
+"      de façon anonymisée lorsque leur suppression porterait atteinte aux "
+"droits de ces personnes.\n"
+"      "
+msgstr ""
+"\nAccount and profile data are kept for as long as the account is active. After a deletion request, they are erased or anonymized within one month, except where the law requires retention, in particular for billing records. Messages and reviews already exchanged with other users may be kept in anonymized form when deleting them would harm those people's rights."
+
+#: templates/legal/privacy.html:94
+msgid "Your rights and data deletion"
+msgstr "Your rights and data deletion"
+
+#: templates/legal/privacy.html:96
+msgid ""
+"\n"
+"      Vous pouvez demander l'accès à vos données, leur rectification, leur "
+"effacement, la limitation de leur traitement,\n"
+"      leur portabilité, ou vous opposer à un traitement fondé sur l'intérêt "
+"légitime.\n"
+"      "
+msgstr ""
+"\nYou may request access to your data, its rectification, its erasure, restriction of processing, its portability, or object to processing based on legitimate interest."
+
+#: templates/legal/privacy.html:102
+msgid ""
+"\n"
+"      Pour demander la suppression de vos données, envoyez un e-mail à\n"
+"      <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a>\n"
+"      depuis l'adresse associée à votre compte, avec pour objet "
+"« Suppression de mes données ».\n"
+"      Indiquez l'adresse e-mail du compte concerné. SAS CLOUDY peut vous "
+"demander une confirmation afin de vérifier\n"
+"      qu'il s'agit bien de vous. La demande est traitée dans un délai d'un "
+"mois : le compte est fermé et les données\n"
+"      personnelles associées sont effacées ou anonymisées, sous réserve des "
+"données que la loi impose de conserver.\n"
+"      "
+msgstr ""
+"\nTo request deletion of your data, send an email to <a href=\"mailto:contact@sailwithme.net\">contact@sailwithme.net</a> from the address linked to your account, with the subject “Deletion of my data”. State the email address of the account concerned. SAS CLOUDY may ask you to confirm the request in order to verify that it is you. The request is handled within one month: the account is closed and the associated personal data is erased or anonymized, except for data the law requires us to keep."
+
+#: templates/legal/privacy.html:112
+msgid ""
+"\n"
+"      Vous pouvez aussi introduire une réclamation auprès de la\n"
+"      <a href=\"https://www.cnil.fr/\" target=\"_blank\" "
+"rel=\"noopener\">CNIL</a>.\n"
+"      "
+msgstr ""
+"\nYou may also lodge a complaint with the <a href=\"https://www.cnil.fr/\" target=\"_blank\" rel=\"noopener\">CNIL</a>."
+
+#: templates/legal/privacy.html:120
+msgid "Cookies"
+msgstr "Cookies"
+
+#: templates/legal/privacy.html:122
+msgid ""
+"\n"
+"      Le site utilise uniquement des cookies nécessaires au fonctionnement : "
+"session de connexion, protection contre\n"
+"      les requêtes frauduleuses et mémorisation de la langue. Aucun cookie "
+"publicitaire n'est déposé.\n"
+"      "
+msgstr ""
+"\nThe site uses only cookies required for it to work: a login session, protection against fraudulent requests, and remembering your language. No advertising cookies are set."
 
 #: templates/listings/confirm_delete.html:6
 msgid "Delete this listing?"
@@ -2308,29 +2526,20 @@ msgstr ""
 "medium text-sky-700 hover:underline\">Log in</a> and link it from your "
 "profile."
 
-#: templates/500.html
-msgid "Sail with Me — Error 500"
-msgstr "Sail with Me — Error 500"
-
-#: templates/500.html
-msgid "Error 500. The crossing is delayed for technical reasons."
-msgstr "Error 500. The crossing is delayed for technical reasons."
-
-#: templates/500.html
-msgid "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
-msgstr "Ladies and gentlemen, your skipper speaking … the crossing is delayed for technical reasons."
-
-#: templates/500.html
-msgid "Error 500"
-msgstr "Error 500"
-
-#: templates/500.html
-msgid "Back to home"
-msgstr "Back to home"
-
-#: templates/500.html
-msgid "Need help? Write to us at"
-msgstr "Need help? Write to us at"
+#~ msgid ""
+#~ "\n"
+#~ "      Les données collectées sont nécessaires au fonctionnement du "
+#~ "service (compte, profil, annonces, messagerie).\n"
+#~ "      Pour toute demande relative à vos données, contactez SAS CLOUDY à "
+#~ "contact@cloudy.fr.\n"
+#~ "      "
+#~ msgstr ""
+#~ "\n"
+#~ "      Data collected is required to operate the service (account, "
+#~ "profile, listings, messaging).\n"
+#~ "      For any request regarding your data, contact SAS CLOUDY at "
+#~ "contact@cloudy.fr.\n"
+#~ "      "
 
 #~ msgid ""
 #~ "Filter by port, programme, and ISO weeks — with no filter, everyone is "
@@ -2353,4 +2562,3 @@ msgstr "Need help? Write to us at"
 
 #~ msgid "Route · Dates · Crew · Details"
 #~ msgstr "Route · Dates · Crew · Details"
-
